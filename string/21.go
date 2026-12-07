@@ -33,3 +33,6 @@ func EncodeRLE(s string) string {
 
 	return res.String()
 }
+
+//"aaabbd22"
+//3:a;2:b;1:d;2:2
